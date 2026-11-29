@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Fixed
+- **The app crashed at launch on some phones (#240)**: on an iPhone 15 Pro Max with iOS 17.0, every version after 4.1.0 closed as soon as it opened, and Settings crashed on 4.1.0. The app wasn't allowed to use the GPU, so drawing a styled icon in a list fell back to an OpenGL path that crashed. It may now use the GPU and the shared graphics buffers.
+
 ## [4.6.0] - 2026-11-28
 
 ### Added
